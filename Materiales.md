@@ -1,1 +1,1 @@
-Welcome to the EcoSun wiki!
+Eco Sun
